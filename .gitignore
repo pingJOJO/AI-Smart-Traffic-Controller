@@ -11,12 +11,6 @@ ENV/
 env/
 *.env
 
-# Large Media Files (>100MB limit on GitHub)
-*.mp4
-*.avi
-*.mov
-*.mkv
-
 # Dataset Raw Images (Excluded to keep repository lightweight)
 Traffic_RL/emergency_dataset/
 
