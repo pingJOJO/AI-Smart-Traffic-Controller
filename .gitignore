@@ -1,0 +1,38 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Environment & Dependencies
+.venv/
+venv/
+ENV/
+env/
+*.env
+
+# Large Media Files (>100MB limit on GitHub)
+*.mp4
+*.avi
+*.mov
+*.mkv
+
+# Dataset Raw Images (Excluded to keep repository lightweight)
+Traffic_RL/emergency_dataset/
+
+# Temporary & Output Logs
+*.log
+tripinfo_ai.xml
+tripinfo_static.xml
+runs/
+
+# IDE & OS Specific
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.swp
+
+# Temporary Scratch & Local Artifacts
+.gemini/
+scratch/
